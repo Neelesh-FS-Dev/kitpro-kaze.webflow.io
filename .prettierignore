@@ -1,0 +1,8 @@
+dist
+node_modules
+legacy
+coverage
+src/styles/kaze.css
+src/styles/lenis.css
+src/animations/interactions.json
+package-lock.json
