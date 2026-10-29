@@ -10,26 +10,24 @@ export default function ConceptSection() {
               <div className="left-image-concept">
                 <div className="image-left-concept">
                   <img
-                    src="/images/6a9782f72ee541fb9b714c0f_5aa7ebc292e48527094ef66cd6bfa307_Black_20Leather_20Pouch_201.da723.webp"
+                    src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=80"
                     loading="lazy"
-                    sizes="100vw"
-                    srcSet="/images/6a9782f72ee541fb9b714c0f_5aa7ebc292e48527094ef66cd6bfa307_Black_20Leather_20Pouch_201-p-500.da723.webp 500w, /images/6a9782f72ee541fb9b714c0f_5aa7ebc292e48527094ef66cd6bfa307_Black_20Leather_20Pouch_201-p-800.da723.webp 800w, /images/6a9782f72ee541fb9b714c0f_5aa7ebc292e48527094ef66cd6bfa307_Black_20Leather_20Pouch_201.da723.webp 892w"
-                    alt="Tall black leather pouch with a central zipper and a metal ring at the top, standing upright on a gray surface."
+                    alt="Open-plan living and dining space in oak and lime plaster, lit by daylight."
                   />
                 </div>
               </div>
               <div className="wrapper-desc-concept">
                 <div className="wrapper-list-concept">
-                  <div className="text-xs">Inspired by the principles of :</div>
+                  <div className="text-xs">Guided by three principles :</div>
                   <ul role="list">
                     <li>
-                      <div className="text-xs">Ma — the beauty of space</div>
+                      <div className="text-xs">Thoughtful, not decorative</div>
                     </li>
                     <li>
-                      <div className="text-xs">Shizen — harmony with nature</div>
+                      <div className="text-xs">Material honesty</div>
                     </li>
                     <li>
-                      <div className="text-xs">Wabi-sabi — beauty in simplicity</div>
+                      <div className="text-xs">Made to be lived in</div>
                     </li>
                   </ul>
                 </div>
@@ -38,7 +36,7 @@ export default function ConceptSection() {
             <div className="wrapper-right-concept">
               <div className="gap-right-concept">
                 <div className="sub-title-about">
-                  <div className="text-xxs">CONCEPT</div>
+                  <div className="text-xxs">PHILOSOPHY</div>
                   <div className="text-xxs">04</div>
                 </div>
               </div>
@@ -46,31 +44,29 @@ export default function ConceptSection() {
                 <div className="wrapper-title-concept">
                   <div className="title-concept">
                     <div className="text-m">
-                      Where Architecture, Nature, and Everyday Life Come Together in Quiet Harmony
+                      Interiors are not decorated but composed around the people who live in them
                     </div>
                   </div>
                 </div>
                 <div className="right-image-concept">
                   <div className="image-right-concept">
                     <img
-                      src="/images/6a9782f72ee541fb9b714c14_646bfab70a9a35506e3aabd3fd5b8f50_Laptop_20in_20Nature_201.da723.webp"
+                      src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=80"
                       loading="lazy"
-                      sizes="(max-width: 767px) 100vw, (max-width: 991px) 728px, 940px"
-                      srcSet="/images/6a9782f72ee541fb9b714c14_646bfab70a9a35506e3aabd3fd5b8f50_Laptop_20in_20Nature_201-p-500.da723.webp 500w, /images/6a9782f72ee541fb9b714c14_646bfab70a9a35506e3aabd3fd5b8f50_Laptop_20in_20Nature_201-p-800.da723.webp 800w, /images/6a9782f72ee541fb9b714c14_646bfab70a9a35506e3aabd3fd5b8f50_Laptop_20in_20Nature_201.da723.webp 1200w"
-                      alt="Silver laptop open and placed among green grass and small white and yellow wildflowers in a natural outdoor setting."
+                      alt="Reading nook with linen seating and soft natural light."
                     />
                   </div>
                 </div>
                 <div className="block-desc-concept">
                   <div className="desc-concept">
                     <div className="text-xxs">
-                      We create considered spaces where light, material, nature, and everyday life exist in quiet
-                      harmony.
+                      We design from the inside out, beginning with how a space is used, then layering material, light,
+                      and proportion.
                     </div>
                   </div>
                   <div className="block-cta-concept">
                     <div className="cta-concept">
-                      <div className="text-xs">See for Projects</div>
+                      <div className="text-xs">View Projects</div>
                       <div className="icon-cta">
                         <img
                           src="/images/6a9e39ca82dc3fb45cf675d8_right-arrow.da723.png"
@@ -95,25 +91,19 @@ export default function ConceptSection() {
             <div className="slide-image-concept">
               <Slider>
                 <img
-                  src="/images/6a9782f72ee541fb9b714c54_6ea76e8473cd921b90019298b188b9b7_op2.da723.webp"
+                  src="https://images.unsplash.com/photo-1631679706909-1844bbd07221?auto=format&fit=crop&w=1200&q=80"
                   loading="lazy"
-                  sizes="100vw"
-                  srcSet="/images/6a9782f72ee541fb9b714c54_6ea76e8473cd921b90019298b188b9b7_op2-p-500.da723.webp 500w, /images/6a9782f72ee541fb9b714c54_6ea76e8473cd921b90019298b188b9b7_op2-p-800.da723.webp 800w, /images/6a9782f72ee541fb9b714c54_6ea76e8473cd921b90019298b188b9b7_op2-p-1080.da723.webp 1080w, /images/6a9782f72ee541fb9b714c54_6ea76e8473cd921b90019298b188b9b7_op2.da723.webp 1200w"
-                  alt="Pair of glossy navy blue high-heeled open-toe sandals with tan insoles on a reflective surface."
+                  alt="Minimal kitchen in oak and natural stone."
                 />
                 <img
-                  src="/images/6a9782f72ee541fb9b714c53_6e44ed1d0db39fa792be184b4a255854_op3.da723.webp"
+                  src="https://images.unsplash.com/photo-1604014237800-1c9102c219da?auto=format&fit=crop&w=1200&q=80"
                   loading="lazy"
-                  sizes="100vw"
-                  srcSet="/images/6a9782f72ee541fb9b714c53_6e44ed1d0db39fa792be184b4a255854_op3-p-500.da723.webp 500w, /images/6a9782f72ee541fb9b714c53_6e44ed1d0db39fa792be184b4a255854_op3.da723.webp 800w"
-                  alt="Modern black turntable with a vinyl record on a white surface against a light gray wall."
+                  alt="Bright, agile workplace built for easy reconfiguration."
                 />
                 <img
-                  src="/images/6aa8acf97a0fdb15c64bc9b4_MinimalistLakesideRoom-ezgif.com-png-to-webp-converter.da723.webp"
+                  src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?auto=format&fit=crop&w=1200&q=80"
                   loading="lazy"
-                  sizes="100vw"
-                  srcSet="/images/6aa8acf97a0fdb15c64bc9b4_MinimalistLakesideRoom-ezgif.com-png-to-webp-converter-p-500.da723.webp 500w, /images/6aa8acf97a0fdb15c64bc9b4_MinimalistLakesideRoom-ezgif.com-png-to-webp-converter-p-800.da723.webp 800w, /images/6aa8acf97a0fdb15c64bc9b4_MinimalistLakesideRoom-ezgif.com-png-to-webp-converter-p-1080.da723.webp 1080w, /images/6aa8acf97a0fdb15c64bc9b4_MinimalistLakesideRoom-ezgif.com-png-to-webp-converter.da723.webp 1200w"
-                  alt="Minimalist wooden room with large floor-to-ceiling windows overlooking a misty lakeside landscape with rocks, grassy shore, and a small cluster of trees."
+                  alt="Compact apartment made to feel generous through warm colour."
                 />
               </Slider>
             </div>

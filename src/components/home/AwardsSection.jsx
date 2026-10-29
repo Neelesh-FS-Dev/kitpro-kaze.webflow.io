@@ -7,62 +7,62 @@ export default function AwardsSection() {
             <div className="block-title-awards">
               <div className="info-title-awards">
                 <div className="text-xs">Founder</div>
-                <div className="text-xs _300">Kaze Studio</div>
+                <div className="text-xs _300">Aditi Jain</div>
               </div>
               <div className="info-title-awards">
-                <div className="text-xs">Kaze Residence</div>
-                <div className="text-xs _300">Tokyo, Japan</div>
+                <div className="text-xs">Studio 04</div>
+                <div className="text-xs _300">Gurgaon, India</div>
               </div>
             </div>
             <div className="title-awards">
               <div className="text-m">
-                An architecture studio exploring the relationship between space, nature, and human experience. We design
-                with a focus on simplicity, balance, and timeless forms.
+                A founder-led interior design studio. Since 2014 we have delivered more than 150 homes and offices, each
+                shaped around the way its people live and work.
               </div>
             </div>
           </div>
           <div className="wrapper-content-awards">
             <div className="content-awards-sub">
-              <div className="text-xxs">ACHIEVEMNT</div>
+              <div className="text-xxs">MILESTONES</div>
               <div className="text-xxs">07</div>
             </div>
             <div className="block-content-awards">
               <div className="content-awards">
-                <div className="text-xxs">Awards</div>
+                <div className="text-xxs">Timeline</div>
                 <div className="content-list-awards">
                   <div className="list-awards">
                     <div className="text-xs">2025</div>
                     <div className="desc-awards">
                       <div className="text-xxs">
-                        Design Excellence Award
+                        150+ Spaces Delivered
                         <br />
-                        Recognition for outstanding architectural
+                        A milestone of completed homes and offices,
                         <br />
-                        concepts and spatial experiences.
+                        still founder-led on every project.
                       </div>
                     </div>
                   </div>
                   <div className="list-awards">
-                    <div className="text-xs">2024</div>
+                    <div className="text-xs">2023</div>
                     <div className="desc-awards">
                       <div className="text-xxs">
-                        Selected Architecture Works
+                        Editorial Recognition
                         <br />
-                        Featured projects exploring the relationship
+                        Featured in Architectural Digest India
                         <br />
-                        between nature, material, and human life.
+                        and Elle Decor.
                       </div>
                     </div>
                   </div>
                   <div className="list-awards">
-                    <div className="text-xs">20+</div>
+                    <div className="text-xs">2014</div>
                     <div className="desc-awards">
                       <div className="text-xxs">
-                        Completed Projects
+                        Studio Founded
                         <br />
-                        Across residential, interior,
+                        Established in Gurgaon with a single
                         <br />
-                        and landscape architecture.en nature, material, and human life.
+                        residential commission.
                       </div>
                     </div>
                   </div>

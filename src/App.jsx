@@ -6,6 +6,14 @@ import InstructionsPage from './pages/InstructionsPage';
 import LicensesPage from './pages/LicensesPage';
 import StyleGuidePage from './pages/StyleGuidePage';
 import ChangelogPage from './pages/ChangelogPage';
+import AboutPage from './pages/AboutPage';
+import ProjectsPage from './pages/ProjectsPage';
+import ProjectDetailPage from './pages/ProjectDetailPage';
+import ServicesPage from './pages/ServicesPage';
+import ContactPage from './pages/ContactPage';
+import './styles/pages.css';
+import './styles/footer.css';
+import './styles/nav.css';
 import NotFoundPage from './pages/NotFoundPage';
 import { handleAnchorClick, resetScroll } from './lib/smoothScroll';
 
@@ -60,6 +68,46 @@ export default function App() {
         element={
           <PageRoot>
             <ChangelogPage />
+          </PageRoot>
+        }
+      />
+      <Route
+        path="/about"
+        element={
+          <PageRoot>
+            <AboutPage />
+          </PageRoot>
+        }
+      />
+      <Route
+        path="/projects"
+        element={
+          <PageRoot>
+            <ProjectsPage />
+          </PageRoot>
+        }
+      />
+      <Route
+        path="/projects/:slug"
+        element={
+          <PageRoot>
+            <ProjectDetailPage />
+          </PageRoot>
+        }
+      />
+      <Route
+        path="/services"
+        element={
+          <PageRoot>
+            <ServicesPage />
+          </PageRoot>
+        }
+      />
+      <Route
+        path="/contact"
+        element={
+          <PageRoot>
+            <ContactPage />
           </PageRoot>
         }
       />

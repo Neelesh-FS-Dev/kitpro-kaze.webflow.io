@@ -2,9 +2,9 @@ import usePageMeta from '../hooks/usePageMeta';
 
 export default function ChangelogPage() {
   usePageMeta({
-    title: 'Changelog - Kaze - React website template',
+    title: 'Changelog — Kaarkhanaa',
     description:
-      'Changelog for the Kaze React template, providing a detailed overview of updates, improvements, bug fixes, design refinements, and performance.',
+      'Changelog for the Kaarkhanaa website: the releases, what changed in each, and the fixes made along the way.',
     noindex: true,
   });
   return (
@@ -16,7 +16,7 @@ export default function ChangelogPage() {
               <h1 className="text-l">changelog</h1>
             </div>
             <div className="descriptions-utility">
-              <p className="text-s">The version or release of the template</p>
+              <p className="text-s">The releases of the Kaarkhanaa website</p>
             </div>
           </div>
         </div>
@@ -28,7 +28,12 @@ export default function ChangelogPage() {
               <div className="text-ml">version 1.0.0</div>
             </div>
             <div className="descriptions-utility changelog-bottom">
-              <p className="text-xs">Initial release of Kaze React template.</p>
+              <p className="text-xs">
+                First React release of the Kaarkhanaa website. Home page with the hero, about, philosophy, services,
+                projects, awards and contact call to action. Content pages for about, projects (with a detail page for
+                each of the 12 projects), services and contact, with an enquiry form that opens a pre-filled email to
+                the studio. Utility pages for the style guide, licences, instructions and changelog.
+              </p>
             </div>
           </div>
         </div>

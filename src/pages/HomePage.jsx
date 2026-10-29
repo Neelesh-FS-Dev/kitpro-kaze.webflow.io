@@ -16,9 +16,9 @@ import CtaSection from '../components/home/CtaSection';
 
 export default function HomePage() {
   usePageMeta({
-    title: 'Kaze - React Website Template',
+    title: 'Kaarkhanaa — Thoughtfully Designed Homes & Offices',
     description:
-      'Explore the Kaze Portfolio, a collection of contemporary spaces shaped by light, material, and the harmony between architecture and nature.',
+      'Founder-led interior design studio Kaarkhanaa, crafting thoughtful homes and offices across Delhi NCR, Rajasthan and Maharashtra.',
   });
 
   // Footer links from other pages arrive here with a hash, so scroll once the sections exist.

@@ -1,8 +1,20 @@
+import { Link } from 'react-router-dom';
 import { SOCIAL_LINKS } from '../../config/site';
 
 export default function Navbar() {
   return (
     <div className="navbar-wrap">
+      <nav className="kp-topnav" aria-label="Main">
+        <Link to="/" className="kp-topnav-logo">
+          Kaarkhanaa
+        </Link>
+        <div className="kp-topnav-links">
+          <Link to="/about">About</Link>
+          <Link to="/projects">Projects</Link>
+          <Link to="/services">Services</Link>
+          <Link to="/contact">Contact</Link>
+        </div>
+      </nav>
       <div className="wrapper-icon-menu">
         <div className="block-open">
           <div className="line-menu v1" />
@@ -19,11 +31,7 @@ export default function Navbar() {
         <div className="wrapper-content-menu">
           <div className="block-logo-menu">
             <div className="logo-menu">
-              <img
-                src="/images/6a9782f72ee541fb9b714c12_d3382d31b97c295084b3796b4e70959f_offsitelogo.da723.png"
-                loading="lazy"
-                alt="offsite logo Abstract radial flower logo with symmetrical petal shapes"
-              />
+              <div className="text-xs">Kaarkhanaa</div>
             </div>
           </div>
           <div className="block-content-menu">
@@ -31,11 +39,9 @@ export default function Navbar() {
               <div className="wraper-image-menu">
                 <div className="image-content-menu">
                   <img
-                    src="/images/6a9782f72ee541fb9b714c0d_8156887462d3c265aa080eda90779b97_Monochrome_20Elegance_201.da723.webp"
+                    src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=904&q=80"
                     loading="lazy"
-                    sizes="(max-width: 904px) 100vw, 904px"
-                    srcSet="/images/6a9782f72ee541fb9b714c0d_8156887462d3c265aa080eda90779b97_Monochrome_20Elegance_201-p-500.da723.webp 500w, /images/6a9782f72ee541fb9b714c0d_8156887462d3c265aa080eda90779b97_Monochrome_20Elegance_201-p-800.da723.webp 800w, /images/6a9782f72ee541fb9b714c0d_8156887462d3c265aa080eda90779b97_Monochrome_20Elegance_201.da723.webp 904w"
-                    alt="Fashion model in a white ribbed turtleneck sweater, white pants, white loafers, and holding a white handbag."
+                    alt="Calm, neutral primary bedroom with natural light."
                   />
                 </div>
               </div>
@@ -54,10 +60,10 @@ export default function Navbar() {
             <div className="content-menu right">
               <div className="block-list-menu">
                 <div className="change-text-color menu">
-                  <div className="text-xs">Our Focus</div>
+                  <div className="text-xs">Explore</div>
                 </div>
                 <div className="wrapper-list-menu">
-                  <a href="#about" className="link-menu-wrapper w-inline-block">
+                  <Link to="/about" className="link-menu-wrapper w-inline-block">
                     <div className="block-menu-wrapper">
                       <div className="menu-number">
                         <div className="change-text-color">
@@ -71,8 +77,8 @@ export default function Navbar() {
                         <div className="text-xs">Studio</div>
                       </div>
                     </div>
-                  </a>
-                  <a href="#project" className="link-menu-wrapper w-inline-block">
+                  </Link>
+                  <Link to="/projects" className="link-menu-wrapper w-inline-block">
                     <div className="block-menu-wrapper">
                       <div className="menu-number">
                         <div className="change-text-color">
@@ -83,26 +89,26 @@ export default function Navbar() {
                     </div>
                     <div className="menu-number italic">
                       <div className="change-text-color">
-                        <div className="text-xs">Selected Works</div>
+                        <div className="text-xs">Selected Work</div>
                       </div>
                     </div>
-                  </a>
-                  <a href="#concept" className="link-menu-wrapper w-inline-block">
+                  </Link>
+                  <Link to="/services" className="link-menu-wrapper w-inline-block">
                     <div className="block-menu-wrapper">
                       <div className="menu-number">
                         <div className="change-text-color">
                           <div className="text-ms">3</div>
                         </div>
                       </div>
-                      <div className="text-ml">VISION</div>
+                      <div className="text-ml">SERVICES</div>
                     </div>
                     <div className="menu-number italic">
                       <div className="change-text-color">
-                        <div className="text-xs">Ma & Nature</div>
+                        <div className="text-xs">What we do</div>
                       </div>
                     </div>
-                  </a>
-                  <a href="#contact" className="link-menu-wrapper w-inline-block">
+                  </Link>
+                  <Link to="/contact" className="link-menu-wrapper w-inline-block">
                     <div className="block-menu-wrapper">
                       <div className="menu-number">
                         <div className="change-text-color">
@@ -113,15 +119,15 @@ export default function Navbar() {
                     </div>
                     <div className="menu-number italic">
                       <div className="change-text-color">
-                        <div className="text-xs">Tokyo / Japan</div>
+                        <div className="text-xs">Gurgaon, India</div>
                       </div>
                     </div>
-                  </a>
+                  </Link>
                 </div>
               </div>
               <div className="block-menu-mail">
-                <a href={SOCIAL_LINKS.mail} className="block-mail w-inline-block">
-                  <div className="text-ms">contact@kazemail.es</div>
+                <a href="mailto:studio@kaarkhanaa.com" className="block-mail w-inline-block">
+                  <div className="text-ms">studio@kaarkhanaa.com</div>
                 </a>
               </div>
             </div>

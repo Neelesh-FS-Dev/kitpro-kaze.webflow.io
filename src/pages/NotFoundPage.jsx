@@ -3,7 +3,7 @@ import usePageMeta from '../hooks/usePageMeta';
 
 export default function NotFoundPage() {
   usePageMeta({
-    title: 'Page not found - Kaze - React website template',
+    title: 'Page not found — Kaarkhanaa',
     description: 'The page you are looking for could not be found.',
     noindex: true,
   });

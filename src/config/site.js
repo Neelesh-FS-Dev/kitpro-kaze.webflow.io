@@ -2,12 +2,12 @@
  * Values that are specific to the deployed site. Change them here rather than in components.
  */
 
-// Target of the "Explore Kaze" button and the studio credit in the footer.
-export const STUDIO_URL = '#';
+// Target of the main call-to-action button.
+export const STUDIO_URL = '/contact';
 
 export const SOCIAL_LINKS = {
-  instagram: 'https://www.instagram.com/',
-  facebook: 'https://www.facebook.com/',
-  linkedin: 'https://www.linkedin.com/',
-  mail: 'https://mail.google.com/',
+  instagram: 'https://www.instagram.com/kaarkhanaa',
+  facebook: 'https://www.facebook.com/kaarkhanaa',
+  linkedin: 'https://www.linkedin.com/company/kaarkhanaa',
+  mail: 'mailto:studio@kaarkhanaa.com',
 };

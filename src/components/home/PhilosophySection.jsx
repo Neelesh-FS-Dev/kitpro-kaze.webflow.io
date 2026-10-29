@@ -11,15 +11,15 @@ export default function PhilosophySection() {
       <div className="w-layout-blockcontainer main-container full-width w-container">
         <div id="about" className="wrapper-philosophy">
           <div className="block-title-philosophy">
-            <div className="text-ml">Refined & Bold Essential</div>
+            <div className="text-ml">Three principles guide every project</div>
           </div>
           <div className="block-line-philosophy">
             <div className="line-philosophy v1">
               <div className="block-text-philosophy">
                 <div className="wrapper-text-philosophy">
-                  <div className="text-xs spacing">IDE</div>
+                  <div className="text-xs spacing">LIS</div>
                 </div>
-                <div className="text-xxs spacing">Ideas</div>
+                <div className="text-xxs spacing">Listening</div>
               </div>
               <div className="line-code w-embed">
                 <svg
@@ -52,9 +52,9 @@ export default function PhilosophySection() {
             <div className="line-philosophy v2">
               <div className="block-text-philosophy">
                 <div className="wrapper-text-philosophy">
-                  <div className="text-xs spacing">CUL</div>
+                  <div className="text-xs spacing">MAT</div>
                 </div>
-                <div className="text-xxs spacing">Culture</div>
+                <div className="text-xxs spacing">Material</div>
               </div>
               <div className="line-code w-embed">
                 <svg
@@ -89,7 +89,7 @@ export default function PhilosophySection() {
                 <div className="wrapper-text-philosophy">
                   <div className="text-xs spacing">LIV</div>
                 </div>
-                <div className="text-xxs spacing">Living</div>
+                <div className="text-xxs spacing">Lived in</div>
               </div>
               <div className="line-code w-embed">
                 <svg
@@ -192,9 +192,9 @@ export default function PhilosophySection() {
             <div className="line-philosophy v6">
               <div className="block-text-philosophy">
                 <div className="wrapper-text-philosophy">
-                  <div className="text-xs spacing">PUR</div>
+                  <div className="text-xs spacing">LIG</div>
                 </div>
-                <div className="text-xxs spacing">Purpose</div>
+                <div className="text-xxs spacing">Light</div>
               </div>
               <div className="line-code w-embed">
                 <svg
@@ -227,9 +227,9 @@ export default function PhilosophySection() {
             <div className="line-philosophy v7">
               <div className="block-text-philosophy">
                 <div className="wrapper-text-philosophy">
-                  <div className="text-xs spacing">SIM</div>
+                  <div className="text-xs spacing">PRO</div>
                 </div>
-                <div className="text-xxs spacing">Simple</div>
+                <div className="text-xxs spacing">Proportion</div>
               </div>
               <div className="line-code w-embed">
                 <svg
@@ -262,9 +262,9 @@ export default function PhilosophySection() {
             <div className="line-philosophy v8">
               <div className="block-text-philosophy">
                 <div className="wrapper-text-philosophy">
-                  <div className="text-xs spacing">BAL</div>
+                  <div className="text-xs spacing">FUN</div>
                 </div>
-                <div className="text-xxs spacing">Balance</div>
+                <div className="text-xxs spacing">Function</div>
               </div>
               <div className="line-code w-embed">
                 <svg

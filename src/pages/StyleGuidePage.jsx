@@ -2,9 +2,8 @@ import usePageMeta from '../hooks/usePageMeta';
 
 export default function StyleGuidePage() {
   usePageMeta({
-    title: 'Style guide - Kaze - React website template',
-    description:
-      "Explore Kaze's comprehensive style guide featuring color palettes, typography standards, button styles, and design guidelines for consistent branding.",
+    title: 'Style guide — Kaarkhanaa',
+    description: 'The colours, typography and buttons used across the Kaarkhanaa website.',
   });
   return (
     <>
@@ -12,7 +11,7 @@ export default function StyleGuidePage() {
         <div className="w-layout-blockcontainer main-container w-container">
           <div className="utility-title">
             <h1 className="text-l">Style guide</h1>
-            <p>Standards and guidelines of this template.</p>
+            <p>Standards and guidelines of the Kaarkhanaa website.</p>
           </div>
         </div>
       </section>
@@ -54,8 +53,8 @@ export default function StyleGuidePage() {
                   <div className="guide-item">
                     <div className="guide-color var-3" />
                     <div className="guide-description">
-                      <div className="text-s bold">Almost Black</div>
-                      <div className="text-s">#00000</div>
+                      <div className="text-s bold">Black</div>
+                      <div className="text-s">#000000</div>
                     </div>
                   </div>
                   <div className="guide-item">
@@ -89,42 +88,42 @@ export default function StyleGuidePage() {
                       <h1>H1- A B C</h1>
                       <div className="guide-typo-description">
                         <div className="text-s bold">Heading 1</div>
-                        <div className="text-s">Anton - 700</div>
+                        <div className="text-s">Italiana - 400</div>
                       </div>
                     </div>
                     <div className="guide-item typo">
                       <h2>H2- A B C</h2>
                       <div className="guide-typo-description">
                         <div className="text-s bold">Heading 2</div>
-                        <div className="text-s">Anton - 700</div>
+                        <div className="text-s">Italiana - 400</div>
                       </div>
                     </div>
                     <div className="guide-item typo">
                       <h3>H3- A B C</h3>
                       <div className="guide-typo-description">
                         <div className="text-s bold">Heading 3</div>
-                        <div className="text-s">Anton - 700</div>
+                        <div className="text-s">Italiana - 400</div>
                       </div>
                     </div>
                     <div className="guide-item typo">
                       <h4>H4- A B C</h4>
                       <div className="guide-typo-description">
                         <div className="text-s bold">Heading 4</div>
-                        <div className="text-s">Anton - 700</div>
+                        <div className="text-s">Italiana - 400</div>
                       </div>
                     </div>
                     <div className="guide-item typo">
                       <h5>H5- A B C</h5>
                       <div className="guide-typo-description">
                         <div className="text-s bold">Heading 5</div>
-                        <div className="text-s">Anton - 700</div>
+                        <div className="text-s">Italiana - 400</div>
                       </div>
                     </div>
                     <div className="guide-item typo">
                       <h6>H6- A B C</h6>
                       <div className="guide-typo-description">
                         <div className="text-s bold">Heading 6</div>
-                        <div className="text-s">Anton - 700</div>
+                        <div className="text-s">Italiana - 400</div>
                       </div>
                     </div>
                   </div>

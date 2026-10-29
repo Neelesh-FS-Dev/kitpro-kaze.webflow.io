@@ -7,44 +7,36 @@ export default function ProjectsSection() {
             <div className="block-bg-project v1">
               <div className="bg-project v1">
                 <img
-                  src="/images/6a9782f72ee541fb9b714c0e_157805df29ba40079fda26984e398f0c_Matte_20Black_20Pouch_20with_20Plant_201.da723.webp"
+                  src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=80"
                   loading="lazy"
-                  sizes="(max-width: 767px) 100vw, (max-width: 991px) 728px, 940px"
-                  srcSet="/images/6a9782f72ee541fb9b714c0e_157805df29ba40079fda26984e398f0c_Matte_20Black_20Pouch_20with_20Plant_201-p-500.da723.webp 500w, /images/6a9782f72ee541fb9b714c0e_157805df29ba40079fda26984e398f0c_Matte_20Black_20Pouch_20with_20Plant_201-p-800.da723.webp 800w, /images/6a9782f72ee541fb9b714c0e_157805df29ba40079fda26984e398f0c_Matte_20Black_20Pouch_20with_20Plant_201.da723.webp 960w"
-                  alt="Matte black resealable pouch standing on a white surface with a potted plant and natural light casting shadows in the background."
+                  alt="The Quiet House, Vasant Vihar, Delhi: a calm home in lime plaster and oak."
                 />
               </div>
             </div>
             <div className="block-bg-project v2">
               <div className="bg-project v2">
                 <img
-                  src="/images/6a9782f72ee541fb9b714c0d_8156887462d3c265aa080eda90779b97_Monochrome_20Elegance_201.da723.webp"
+                  src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
                   loading="lazy"
-                  sizes="(max-width: 767px) 100vw, (max-width: 991px) 728px, 904px"
-                  srcSet="/images/6a9782f72ee541fb9b714c0d_8156887462d3c265aa080eda90779b97_Monochrome_20Elegance_201-p-500.da723.webp 500w, /images/6a9782f72ee541fb9b714c0d_8156887462d3c265aa080eda90779b97_Monochrome_20Elegance_201-p-800.da723.webp 800w, /images/6a9782f72ee541fb9b714c0d_8156887462d3c265aa080eda90779b97_Monochrome_20Elegance_201.da723.webp 904w"
-                  alt="Fashion model in a white ribbed turtleneck sweater, white pants, white loafers, and holding a white handbag."
+                  alt="Aravalli Villa, Jaipur: a contemporary villa framed by stone and shade."
                 />
               </div>
             </div>
             <div className="block-bg-project v3">
               <div className="bg-project v3">
                 <img
-                  src="/images/6a9782f72ee541fb9b714c54_6ea76e8473cd921b90019298b188b9b7_op2.da723.webp"
+                  src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=80"
                   loading="lazy"
-                  sizes="100vw"
-                  srcSet="/images/6a9782f72ee541fb9b714c54_6ea76e8473cd921b90019298b188b9b7_op2-p-500.da723.webp 500w, /images/6a9782f72ee541fb9b714c54_6ea76e8473cd921b90019298b188b9b7_op2-p-800.da723.webp 800w, /images/6a9782f72ee541fb9b714c54_6ea76e8473cd921b90019298b188b9b7_op2-p-1080.da723.webp 1080w, /images/6a9782f72ee541fb9b714c54_6ea76e8473cd921b90019298b188b9b7_op2.da723.webp 1200w"
-                  alt="Pair of glossy navy blue high-heeled open-toe sandals with tan insoles on a reflective surface."
+                  alt="Northbridge HQ, Cyber City, Gurgaon: an investment firm headquarters with warm light."
                 />
               </div>
             </div>
             <div className="block-bg-project v4">
               <div className="bg-project v4">
                 <img
-                  src="/images/6a9782f72ee541fb9b714c14_646bfab70a9a35506e3aabd3fd5b8f50_Laptop_20in_20Nature_201.da723.webp"
+                  src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=900&q=80"
                   loading="lazy"
-                  sizes="(max-width: 767px) 100vw, (max-width: 991px) 728px, 940px"
-                  srcSet="/images/6a9782f72ee541fb9b714c14_646bfab70a9a35506e3aabd3fd5b8f50_Laptop_20in_20Nature_201-p-500.da723.webp 500w, /images/6a9782f72ee541fb9b714c14_646bfab70a9a35506e3aabd3fd5b8f50_Laptop_20in_20Nature_201-p-800.da723.webp 800w, /images/6a9782f72ee541fb9b714c14_646bfab70a9a35506e3aabd3fd5b8f50_Laptop_20in_20Nature_201.da723.webp 1200w"
-                  alt="Silver laptop open and placed among green grass and small white and yellow wildflowers in a natural outdoor setting."
+                  alt="Sea Breeze Duplex, Worli, Mumbai: a sea-facing duplex in ivory and pale teak."
                 />
               </div>
             </div>
@@ -53,27 +45,27 @@ export default function ProjectsSection() {
             <div className="block-title-project">
               <div className="text-xxs">08</div>
               <div className="list-title-project">
-                <div className="text-xxs">PROJECTS</div>
+                <div className="text-xxs">SELECTED WORK</div>
                 <div className="list-project">
                   <div className="projects v1">
                     <div className="line-project v1" />
                     <div className="gap-project v1" />
-                    <div className="text-m">KAZE HOUSE</div>
+                    <div className="text-m">THE QUIET HOUSE</div>
                   </div>
                   <div className="projects v2">
                     <div className="line-project v2" />
                     <div className="gap-project v2" />
-                    <div className="text-m">SORA RETREAT</div>
+                    <div className="text-m">ARAVALLI VILLA</div>
                   </div>
                   <div className="projects v3">
                     <div className="line-project v3" />
                     <div className="gap-project v3" />
-                    <div className="text-m">MA COURTYARD</div>
+                    <div className="text-m">NORTHBRIDGE HQ</div>
                   </div>
                   <div className="projects v4">
                     <div className="line-project v4" />
                     <div className="gap-project v4" />
-                    <div className="text-m">HIKARI VILLA</div>
+                    <div className="text-m">SEA BREEZE DUPLEX</div>
                   </div>
                 </div>
               </div>
@@ -85,49 +77,47 @@ export default function ProjectsSection() {
                     <div className="text-xxs">Residential</div>
                   </div>
                   <div className="block-category-project v2">
-                    <div className="text-xxs">Hospitality</div>
+                    <div className="text-xxs">Luxury Villas</div>
                   </div>
                   <div className="block-category-project v3">
-                    <div className="text-xxs">Interior</div>
+                    <div className="text-xxs">Office Spaces</div>
                   </div>
                   <div className="block-category-project v4">
-                    <div className="text-xxs">Private</div>
+                    <div className="text-xxs">Apartments</div>
                   </div>
                 </div>
                 <div className="desc-project">
                   <div className="block-desc-projects v1">
                     <div className="text-ms">
-                      A mountain retreat designed to create moments of stillness through natural textures
+                      A serene four-bedroom home built on lime plaster, oak, and soft light.
                     </div>
                   </div>
                   <div className="block-desc-projects v2">
                     <div className="text-ms">
-                      A contemporary Japanese residence exploring the relationship between indoor spaces
+                      A contemporary villa that frames the Aravalli hills through stone and shade.
                     </div>
                   </div>
                   <div className="block-desc-projects v3">
                     <div className="text-ms">
-                      Inspired by the Japanese concept of Ma, the project explores the balance
+                      A boutique investment firm's headquarters balancing gravitas with warmth.
                     </div>
                   </div>
                   <div className="block-desc-projects v4">
-                    <div className="text-ms">
-                      A minimalist villa designed around changing daylight, natural materials, and a deeper
-                    </div>
+                    <div className="text-ms">A breezy sea-facing duplex layered in ivory, cane, and pale teak.</div>
                   </div>
                 </div>
                 <div className="location-project">
                   <div className="block-location-project v1">
-                    <div className="text-xs">Kyoto / Japan</div>
+                    <div className="text-xs">Vasant Vihar, Delhi</div>
                   </div>
                   <div className="block-location-project v2">
-                    <div className="text-xs">Nagano / Japan</div>
+                    <div className="text-xs">Jaipur, Rajasthan</div>
                   </div>
                   <div className="block-location-project v3">
-                    <div className="text-xs">Tokyo / Japan</div>
+                    <div className="text-xs">Cyber City, Gurgaon</div>
                   </div>
                   <div className="block-location-project v4">
-                    <div className="text-xs">Kanazawa / Japan</div>
+                    <div className="text-xs">Worli, Mumbai</div>
                   </div>
                 </div>
               </div>

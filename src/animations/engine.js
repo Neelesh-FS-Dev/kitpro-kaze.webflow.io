@@ -230,7 +230,7 @@ function bindTrigger(trigger, elements, timeline, state, track) {
   }
 }
 
-async function runInteraction(interaction, scopeEl, root, track, gsapContext, splits) {
+async function runInteraction(interaction, scopeEl, root, track, gsapContext, splits, lifecycle) {
   const scenes = await loadScenes(interaction);
   const context = { root, scopeEl, scenes, triggerEl: null, splits, track };
   const hasWithin = interaction.actions.some((action) => action.targets.some((target) => target.within));
@@ -247,8 +247,12 @@ async function runInteraction(interaction, scopeEl, root, track, gsapContext, sp
     for (const { triggerEl } of instances) {
       const instanceContext = { ...context, triggerEl };
       const timeline = buildTimeline(interaction, instanceContext);
+      if (hasScroll(interaction)) lifecycle.scrolls.push(timeline);
       const state = { open: false };
-      if (loads) timeline.play();
+      if (loads) {
+        timeline.play();
+        lifecycle.loads.push(timeline);
+      }
 
       for (const trigger of triggers) {
         const elements = triggerEl ? [triggerEl] : queryAll(scopeEl, trigger.target.selector);
@@ -277,6 +281,7 @@ export function mountInteractions(root) {
     const cleanups = [];
     const track = (cleanup) => cleanups.push(cleanup);
     const splits = new Map();
+    const lifecycle = { loads: [], scrolls: [] };
     const gsapContext = gsap.context(() => {});
     const finish = () => {
       cleanups.forEach((cleanup) => cleanup());
@@ -293,7 +298,7 @@ export function mountInteractions(root) {
             ? Array.from(root.querySelectorAll(`[data-component-id="${interaction.scope.componentId}"]`))
             : [root];
         for (const scopeEl of scopes) {
-          await runInteraction(interaction, scopeEl, root, track, gsapContext, splits);
+          await runInteraction(interaction, scopeEl, root, track, gsapContext, splits, lifecycle);
           if (token !== version) {
             finish();
             return;
@@ -301,6 +306,15 @@ export function mountInteractions(root) {
         }
       }
       teardown = finish;
+      // Scroll timelines record their start values when they first render. Load animations set the hero and
+      // other elements to their start states at that moment, so re-read the settled layout once they finish.
+      Promise.all(
+        lifecycle.loads.map((timeline) => new Promise((resolve) => timeline.eventCallback('onComplete', resolve))),
+      ).then(() => {
+        if (token !== version) return;
+        lifecycle.scrolls.forEach((timeline) => timeline.invalidate());
+        ScrollTrigger.refresh();
+      });
     } catch (error) {
       finish();
       console.error('Interactions could not be set up.', error);

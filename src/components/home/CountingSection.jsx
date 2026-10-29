@@ -34,20 +34,20 @@ export default function CountingSection() {
             <div className="block-content-counting">
               <div className="wrapper-title-counting">
                 <div className="block-title-counting">
-                  <div className="text-m">SPACES CREATED</div>
-                  <div className="text-m">SQ.M. BUILT AREA</div>
-                  <div className="text-m">PROJECTS DESIGNED</div>
+                  <div className="text-m">PROJECTS COMPLETED</div>
+                  <div className="text-m">STATES SERVED</div>
+                  <div className="text-m">HAPPY CLIENTS</div>
                 </div>
               </div>
               <div className="wrapper-number-counting">
                 <div className="block-title-number v1">
-                  <div className="text-xl change-font">36+</div>
+                  <div className="text-xl change-font">150+</div>
                 </div>
                 <div className="block-title-number v2">
-                  <div className="text-xl change-font">18,5</div>
+                  <div className="text-xl change-font">3</div>
                 </div>
                 <div className="block-title-number v3">
-                  <div className="text-xl change-font">24+</div>
+                  <div className="text-xl change-font">60+</div>
                 </div>
               </div>
             </div>

@@ -3,9 +3,9 @@ import SiteFooter from '../components/layout/SiteFooter';
 
 export default function InstructionsPage() {
   usePageMeta({
-    title: 'Instruction - Kaze - React website template',
+    title: 'Instructions — Kaarkhanaa',
     description:
-      'Documentation page for the Kaze React template with setup instructions, customization tips, and guidance for using the template.',
+      'Instructions for running, editing and maintaining the Kaarkhanaa website, including how its animations are set up.',
   });
   return (
     <>
@@ -26,7 +26,7 @@ export default function InstructionsPage() {
             <div className="step-instructions heading">
               <div className="descriptions-instrcutions">
                 <div className="text-xxs">
-                  This template uses GSAP (GreenSock Animation Platform) to create smooth, high-performance animations
+                  This website uses GSAP (GreenSock Animation Platform) to create smooth, high-performance animations
                   across multiple sections of the website. All GSAP scripts are written in pure JavaScript and organized
                   for easy customization, allowing you to adjust animation speed, direction, easing, triggers, and
                   timing without affecting the overall structure.
