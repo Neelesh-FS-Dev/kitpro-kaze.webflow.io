@@ -1,5 +1,5 @@
 /**
- * Studio copy and contact details for kaarkhanaa.vercel.app. Edit the text here rather than in the page components.
+ * Studio copy and  details for kaarkhanaa.vercel.app. Edit the text here rather than in the page components.
  */
 
 export const STUDIO = {
