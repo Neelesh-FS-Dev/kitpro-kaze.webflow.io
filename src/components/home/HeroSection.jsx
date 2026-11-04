@@ -1,3 +1,11 @@
+import { photo } from '../../lib/photo';
+
+// The full-width banner is the first image on the page, so it loads eagerly at high priority.
+// shortcut: the same widths are repeated in index.html's preload by hand, change both together, or move to a shared list once more banners get preloaded.
+const HERO_PHOTO = 'photo-1618221195710-dd6b41faaea6';
+const HERO_WIDTHS = [800, 1200, 1600, 2000];
+const heroSrcSet = HERO_WIDTHS.map((w) => `${photo(HERO_PHOTO, w)} ${w}w`).join(', ');
+
 export default function HeroSection() {
   return (
     <section className="main-section hero">
@@ -74,8 +82,10 @@ export default function HeroSection() {
               <div className="wrapper-image-hero">
                 <div className="block-image-hero v1">
                   <img
-                    src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=2000&q=80"
-                    loading="lazy"
+                    src={photo(HERO_PHOTO, 1600)}
+                    srcSet={heroSrcSet}
+                    sizes="100vw"
+                    fetchPriority="high"
                     alt="Light-filled living room with oak joinery, lime plaster walls, and soft natural light."
                   />
                 </div>
